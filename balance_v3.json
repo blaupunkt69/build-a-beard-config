@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 3,
+  "minAppBuild": 1,
+  "contentVersion": 1,
+  "environment": "production",
+  "publishedAt": "2026-11-27T00:00:00Z",
+  "signatureKeyId": "prod-k1",
+  "game": {
+    "maxBeardLevel": 5,
+    "gameDayStartHour": 4,
+    "initialCharacterAssignment": "UNIFORM_RANDOM",
+    "nextCharacterUnlock": "COMPLETE_PREVIOUS"
+  },
+  "growth": {
+    "stages": [
+      {
+        "from": 1,
+        "to": 2,
+        "gate": "CUMULATIVE_DAYS",
+        "requiredDays": 7
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "gate": "PROTECTED_STREAK",
+        "requiredDays": 7
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "gate": "PROTECTED_STREAK",
+        "requiredDays": 7
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "gate": "PROTECTED_STREAK",
+        "requiredDays": 7
+      }
+    ],
+    "maxQualifyingDaysPerGameDay": 1,
+    "nextCharacterGrowthStartsNextDay": true
+  },
+  "dayPass": {
+    "initialBalance": 0,
+    "rewardPerGrowth": 1,
+    "coverageDaysPerCard": 1,
+    "addsQualifyingDay": false,
+    "autoUseDefault": true,
+    "expires": false,
+    "purchaseEnabled": false
+  },
+  "economy": {
+    "currencyId": "BC",
+    "initialBalance": 200,
+    "rewards": {
+      "completedCare": 20,
+      "firstDailyCarePerCharacter": 30,
+      "beardGrowth": 100,
+      "characterMastered": 300,
+      "collectionCompleted": 1000
+    },
+    "prices": {}
+  },
+  "xp": {
+    "toolCompleted": 10,
+    "careCompleted": 25,
+    "firstDailyCare": 25,
+    "beardGrowth": 100,
+    "characterMastered": 500,
+    "collectionCompleted": 1000
+  },
+  "notifications": {
+    "enabledByDefault": false,
+    "preferredTime": "07:30",
+    "quietHoursStart": "21:00",
+    "quietHoursEnd": "06:00",
+    "maxPer24Hours": 1,
+    "maxPer7Days": 3,
+    "maxPer30Days": 8
+  },
+  "characters": [
+    {
+      "id": "C01",
+      "enabled": true
+    },
+    {
+      "id": "C02",
+      "enabled": true
+    },
+    {
+      "id": "C03",
+      "enabled": true
+    },
+    {
+      "id": "C04",
+      "enabled": true
+    },
+    {
+      "id": "C05",
+      "enabled": true
+    }
+  ],
+  "features": {
+    "widgetEnabled": true,
+    "weeklyChallengesEnabled": false,
+    "seasonalContentEnabled": false,
+    "premiumPurchasesEnabled": false,
+    "paidStreakRecoveryEnabled": false,
+    "paidGrowthSkipEnabled": false
+  }
+}
